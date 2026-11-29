@@ -1,27 +1,9 @@
 class Solution {
 public:
-    int cheapest;
-    int dp[1001][1501];
-    vector<int> copies;
-    int solve(int n, int budget, vector<vector<int>>& items) {
-        if (n == 0) {
-            return budget / cheapest;
-        }
-        if (dp[n][budget] != -1)
-            return dp[n][budget];
-        int take = 0, not_take = 0;
-        if (items[n - 1][1] <= budget) {
-            take = 1 + copies[n - 1] +
-                   solve(n - 1, budget - items[n - 1][1], items);
-            not_take = solve(n - 1, budget, items);
-        } else
-            not_take = solve(n - 1, budget, items);
-        return dp[n][budget] = max(take, not_take);
-    }
     int maximumSaleItems(vector<vector<int>>& items, int budget) {
         int n = items.size();
-        copies.assign(n, 0);
-        cheapest = items[0][1];
+        int cheapest = items[0][1];
+        vector<int> copies(n, 0);
         for (int i = 0; i < n; i++) {
             cheapest = min(cheapest, items[i][1]);
             for (int j = 0; j < n; j++) {
@@ -30,7 +12,21 @@ public:
                 }
             }
         }
-        memset(dp, -1, sizeof(dp));
-        return solve(n, budget, items);
+        vector<vector<int>> dp(n + 1, vector<int>(budget + 1, 0));
+        for (int budg = 1; budg <= budget; budg++) {
+            dp[0][budg] = budg / cheapest;
+        }
+        for (int i = 1; i <= n; i++) {
+            for (int w = 1; w <= budget; w++) {
+                int take = 0, not_take = 0;
+                if (items[i - 1][1] <= w) {
+                    take = 1 + copies[i - 1] + dp[i - 1][w - items[i - 1][1]];
+                    not_take = dp[i - 1][w];
+                } else
+                    not_take = dp[i - 1][w];
+                dp[i][w] = max(take, not_take);
+            }
+        }
+        return dp[n][budget];
     }
 };
