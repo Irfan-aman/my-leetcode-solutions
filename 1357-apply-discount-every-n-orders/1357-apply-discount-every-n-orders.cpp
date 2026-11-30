@@ -19,9 +19,8 @@ public:
         for (int i = 0; i < product.size(); i++) {
             total += (double)mpp[product[i]] * amount[i];
         }
-        if (customer == n) {
+        if (customer %n==0) {
             total *= (double)(100 - discount) / 100;
-            customer = 0;
         }
         return total;
     }
