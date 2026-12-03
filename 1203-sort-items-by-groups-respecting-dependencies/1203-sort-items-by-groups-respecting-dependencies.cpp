@@ -15,7 +15,7 @@ public:
                 if(indegree[v]==0)q.push(v);
             }
         }
-        return res.size()==adj.size()?res:vector<int>();
+        return res.size()==indegree.size()?res:vector<int>();
     }
     vector<int> sortItems(int n, int m, vector<int>& group, vector<vector<int>>& beforeItems) {
         for(int i=0;i<n;i++){
