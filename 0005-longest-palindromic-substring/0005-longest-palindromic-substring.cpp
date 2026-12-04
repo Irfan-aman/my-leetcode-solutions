@@ -5,9 +5,9 @@ public:
         if(i>=j)return true;
         if(dp[i][j]!=-1)return dp[i][j];
         if(s[i]==s[j]){
-            return isPalindrome(s,i+1,j-1);
+            return dp[i][j]=isPalindrome(s,i+1,j-1);
         }
-        return false;
+        return dp[i][j]=false;
     }
     string longestPalindrome(string s) {
         int n=s.size();
