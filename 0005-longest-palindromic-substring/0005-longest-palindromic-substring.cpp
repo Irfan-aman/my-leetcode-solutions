@@ -1,26 +1,24 @@
 class Solution {
 public:
-    int dp[1001][1001];
-    bool isPalindrome(string &s,int i,int j){
-        if(i>=j)return true;
-        if(dp[i][j]!=-1)return dp[i][j];
-        if(s[i]==s[j]){
-            return dp[i][j]=isPalindrome(s,i+1,j-1);
-        }
-        return dp[i][j]=false;
-    }
     string longestPalindrome(string s) {
         int n=s.size();
-        memset(dp,-1,sizeof(dp));
-        int maxLen=0 , startIdx=-1;
-        for(int i=0;i<n;i++){
-            for(int j=i;j<n;j++){
-                if(isPalindrome(s,i,j)){
+        int maxLen=1, startIdx=0;
+        vector<vector<bool>> dp(n,vector<bool>(n));
+        for(int i=0;i<n;i++)dp[i][i]=true;
+        for(int L=2;L<=n;L++){
+            for(int i=0;i<n-L+1;i++){
+                int j=i+L-1;
+                if(s[i]==s[j] && L==2){
+                    dp[i][j]=true;
+                    maxLen=2;
+                    startIdx=i;
+                }else if(s[i]==s[j] && dp[i+1][j-1]){
+                    dp[i][j]=true;
                     if(j-i+1>maxLen){
                         maxLen=j-i+1;
                         startIdx=i;
                     }
-                }
+                }else dp[i][j]=false;
             }
         }
         return s.substr(startIdx,maxLen);
