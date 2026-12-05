@@ -1,16 +1,15 @@
 class Solution {
 public:
     string resultingString(string s) {
-        stack<int> st;
+        stack<char> st;
         for(int i=0;i<s.size();i++){
-            int curr=s[i]-'a';
-            if(!st.empty() && ((curr+1)%26==st.top() || (curr-1+26)%26==st.top())){
+            if(!st.empty() && (abs(s[i]-st.top())==1 || abs(s[i]-st.top())==25)){
                 st.pop();
-            }else st.push(curr);
+            }else st.push(s[i]);
         }
         string res="";
         while(!st.empty()){
-            res.push_back(st.top()+'a');
+            res.push_back(st.top());
             st.pop();
         }
         reverse(res.begin(),res.end());
