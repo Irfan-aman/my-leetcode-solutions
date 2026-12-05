@@ -1,18 +1,12 @@
 class Solution {
 public:
     string resultingString(string s) {
-        stack<char> st;
+        string res;
         for(int i=0;i<s.size();i++){
-            if(!st.empty() && (abs(s[i]-st.top())==1 || abs(s[i]-st.top())==25)){
-                st.pop();
-            }else st.push(s[i]);
+            if(!res.empty() && (abs(s[i]-res.back())==1 || abs(s[i]-res.back())==25)){
+                res.pop_back();
+            }else res.push_back(s[i]);
         }
-        string res="";
-        while(!st.empty()){
-            res.push_back(st.top());
-            st.pop();
-        }
-        reverse(res.begin(),res.end());
         return res;
     }
 };
