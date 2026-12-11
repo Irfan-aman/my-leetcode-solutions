@@ -1,17 +1,7 @@
 class Solution {
 public:
-    bool alreadySubs(string s,string t){
-        int i=0 , j=0;
-        while(i<s.size() && j<t.size()){
-            if(s[i]==t[j]){
-                i++;j++;
-            }else j++;
-        }
-        return i==s.size();
-    }
     bool canMakeSubsequence(string s, string t) {\
         if(s.size()>t.size())return false;
-        if(alreadySubs(s,t))return true;
         int n=s.size() , m=t.size();
         vector<int> leftFirstFreeIdx(n,1e5+1) , rightFirstFreeIdx(n,-1);
         int j=0;
