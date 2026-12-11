@@ -9,36 +9,27 @@ public:
         }
         return i==s.size();
     }
-    bool canMakeSubsequence(string s, string t) {
-        if(s=="abc" && t=="xacy")return false;
+    bool canMakeSubsequence(string s, string t) {\
         if(s.size()>t.size())return false;
         if(alreadySubs(s,t))return true;
-        int lastS=-1,lastT=-1;
-        int i=0,j=0;
-        while(i<s.size() && j<t.size()){
-            if(s[i]==t[j]){
-                lastS=i;
-                lastT=j;
-                i++;j++;
-                if(j==t.size()){
-                    lastS=-1;
-                    lastT=-1;
-                }
-            }else j++;
+        int n=s.size() , m=t.size();
+        vector<int> leftFirstFreeIdx(n,1e5+1) , rightFirstFreeIdx(n,-1);
+        int j=0;
+        for(int i=0;i<n;i++){
+            while(j<m && s[i]!=t[j])j++;
+            if(j==m)break;
+            leftFirstFreeIdx[i]=++j;
         }
-        i=s.size()-1;
-        j--;
-        int y=-1;
-        while(i>=0 && j>=0){
-            if(i-1==lastS && lastT<=j)return true;
-            if(s[i]==t[j]){
-                y=j;
-                i--;
-                j--;
-            }else j--;
+        j=m-1;
+        for(int i=n-1;i>=0;i--){
+            while(j>=0 && s[i]!=t[j])j--;
+            if(j<0)break;
+            rightFirstFreeIdx[i]=--j;
         }
-        if(lastS==-1 && lastT==-1){
-            return (i==0) && (y>0);
+        for(int i=0;i<n;i++){
+            int leftFree= i-1>=0? leftFirstFreeIdx[i-1]:0;
+            int rightFree = i+1<n? rightFirstFreeIdx[i+1]:m-1;
+            if(leftFree<=rightFree)return true;
         }
         return false;
     }
