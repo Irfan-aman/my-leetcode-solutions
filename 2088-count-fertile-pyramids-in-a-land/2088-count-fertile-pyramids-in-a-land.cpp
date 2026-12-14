@@ -13,9 +13,7 @@ public:
         }
         for(int i=1;i<m;i++){
             for(int j=1;j<n-1;j++){
-                if(grid[i][j]>1){
-                    grid[i][j] = 1;
-                }
+                grid[i][j]= grid[i][j]>=1?1:0;
             }
         }
         for(int i=m-2;i>=0;i--){
