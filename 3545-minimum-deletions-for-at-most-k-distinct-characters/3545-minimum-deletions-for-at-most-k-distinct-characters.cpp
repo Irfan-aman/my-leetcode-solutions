@@ -6,10 +6,6 @@ public:
             freq[ch-'a']++;
         }
         sort(freq.begin(),freq.end(),greater<int>());
-        int res=0;
-        for(int i=k;i<26;i++){
-            res+=freq[i];
-        }
-        return res;
+        return accumulate(freq.begin()+k,freq.end(),0);
     }
 };
