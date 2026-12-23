@@ -281,6 +281,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Irfan-aman/my-leetcode-solutions/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Irfan-aman/my-leetcode-solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Irfan-aman/my-leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [2262-total-appeal-of-a-string](https://github.com/Irfan-aman/my-leetcode-solutions/tree/master/2262-total-appeal-of-a-string) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Irfan-aman/my-leetcode-solutions/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Irfan-aman/my-leetcode-solutions/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Irfan-aman/my-leetcode-solutions/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
@@ -372,6 +373,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2094-finding-3-digit-even-numbers](https://github.com/Irfan-aman/my-leetcode-solutions/tree/master/2094-finding-3-digit-even-numbers) |
 | [2121-intervals-between-identical-elements](https://github.com/Irfan-aman/my-leetcode-solutions/tree/master/2121-intervals-between-identical-elements) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/Irfan-aman/my-leetcode-solutions/tree/master/2215-find-the-difference-of-two-arrays) |
+| [2262-total-appeal-of-a-string](https://github.com/Irfan-aman/my-leetcode-solutions/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/Irfan-aman/my-leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Irfan-aman/my-leetcode-solutions/tree/master/2301-match-substring-after-replacement) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/Irfan-aman/my-leetcode-solutions/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
@@ -632,6 +634,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Irfan-aman/my-leetcode-solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Irfan-aman/my-leetcode-solutions/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Irfan-aman/my-leetcode-solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2262-total-appeal-of-a-string](https://github.com/Irfan-aman/my-leetcode-solutions/tree/master/2262-total-appeal-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/Irfan-aman/my-leetcode-solutions/tree/master/2301-match-substring-after-replacement) |
 | [2409-count-days-spent-together](https://github.com/Irfan-aman/my-leetcode-solutions/tree/master/2409-count-days-spent-together) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Irfan-aman/my-leetcode-solutions/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
