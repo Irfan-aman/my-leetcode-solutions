@@ -456,6 +456,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0263-ugly-number](https://github.com/Irfan-aman/my-leetcode-solutions/tree/master/0263-ugly-number) |
 | [0264-ugly-number-ii](https://github.com/Irfan-aman/my-leetcode-solutions/tree/master/0264-ugly-number-ii) |
 | [0292-nim-game](https://github.com/Irfan-aman/my-leetcode-solutions/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/Irfan-aman/my-leetcode-solutions/tree/master/0319-bulb-switcher) |
 | [0371-sum-of-two-integers](https://github.com/Irfan-aman/my-leetcode-solutions/tree/master/0371-sum-of-two-integers) |
 | [0445-add-two-numbers-ii](https://github.com/Irfan-aman/my-leetcode-solutions/tree/master/0445-add-two-numbers-ii) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Irfan-aman/my-leetcode-solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -1284,6 +1285,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/Irfan-aman/my-leetcode-solutions/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/Irfan-aman/my-leetcode-solutions/tree/master/0319-bulb-switcher) |
 ## Impartial Game
 |  |
 | ------- |
