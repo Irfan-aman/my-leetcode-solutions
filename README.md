@@ -179,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3886-sum-of-sortable-integers](https://github.com/Irfan-aman/my-leetcode-solutions/tree/master/3886-sum-of-sortable-integers) |
 | [3903-smallest-stable-index-i](https://github.com/Irfan-aman/my-leetcode-solutions/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/Irfan-aman/my-leetcode-solutions/tree/master/3904-smallest-stable-index-ii) |
+| [3921-score-validator](https://github.com/Irfan-aman/my-leetcode-solutions/tree/master/3921-score-validator) |
 | [3934-smallest-unique-subarray](https://github.com/Irfan-aman/my-leetcode-solutions/tree/master/3934-smallest-unique-subarray) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/Irfan-aman/my-leetcode-solutions/tree/master/3942-minimum-operations-to-sort-a-permutation) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Irfan-aman/my-leetcode-solutions/tree/master/3946-maximum-number-of-items-from-sale-i) |
@@ -661,6 +662,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3813-vowel-consonant-score](https://github.com/Irfan-aman/my-leetcode-solutions/tree/master/3813-vowel-consonant-score) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Irfan-aman/my-leetcode-solutions/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Irfan-aman/my-leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
+| [3921-score-validator](https://github.com/Irfan-aman/my-leetcode-solutions/tree/master/3921-score-validator) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Irfan-aman/my-leetcode-solutions/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 | [3983-subsequence-after-one-replacement](https://github.com/Irfan-aman/my-leetcode-solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Sliding Window
@@ -814,6 +816,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Irfan-aman/my-leetcode-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3813-vowel-consonant-score](https://github.com/Irfan-aman/my-leetcode-solutions/tree/master/3813-vowel-consonant-score) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Irfan-aman/my-leetcode-solutions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3921-score-validator](https://github.com/Irfan-aman/my-leetcode-solutions/tree/master/3921-score-validator) |
 ## Breadth-First Search
 |  |
 | ------- |
