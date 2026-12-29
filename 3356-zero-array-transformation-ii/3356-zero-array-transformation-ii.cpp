@@ -1,7 +1,7 @@
 class Solution {
 public:
     int n;
-    bool zeroArray(int k,vector<int> nums,vector<vector<int>>& queries){
+    bool zeroArray(int k,vector<int>& nums,vector<vector<int>>& queries){
         vector<int> diff(n,0);
         for(int i=0;i<k;i++){
             int l=queries[i][0],r=queries[i][1],val=queries[i][2];
@@ -11,8 +11,7 @@ public:
         int sum=0;
         for(int i=0;i<n;i++){
             sum+=diff[i];
-            nums[i]=max(0,nums[i]+sum);
-            if(nums[i]!=0)return false;
+            if(nums[i]+sum>0)return false;
         }
         return true;
     }
